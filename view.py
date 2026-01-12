@@ -120,8 +120,8 @@ class ParametresWindow:
         
         ttk.Button(btn_frame, text="Annuler", 
                   command=self.annuler).pack(side=tk.LEFT, padx=5)
-        ttk.Button(btn_frame, text="Appliquer", 
-                  command=self.appliquer).pack(side=tk.LEFT, padx=5)
+        # ttk.Button(btn_frame, text="Appliquer", 
+        #           command=self.appliquer).pack(side=tk.LEFT, padx=5)
         ttk.Button(btn_frame, text="OK", 
                   command=self.ok).pack(side=tk.LEFT, padx=5)
     
